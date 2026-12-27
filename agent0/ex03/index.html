@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Newsroom — Front Page</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .editions-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 2rem;
+            max-width: 1200px;
+            margin: 2rem auto;
+            padding: 0 1rem;
+        }
+        .edition-label {
+            font-size: 0.75rem;
+            font-weight: 700;
+            letter-spacing: 0.12em;
+            text-transform: uppercase;
+            color: #888;
+            margin-bottom: 0.5rem;
+        }
+        @media (max-width: 768px) {
+            .editions-grid { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+
+    <header class="site-header">
+        <div class="header-inner">
+            <p class="publication-label">AI-Generated Press</p>
+            <h1 class="publication-name">The Newsroom</h1>
+            <p class="publication-tagline">Powered by prompts. Written by you.</p>
+        </div>
+    </header>
+
+    <div class="editions-grid">
+
+        <article class="article-card">
+            <div class="article-meta">
+                <span class="article-section">Breaking News</span>
+                <span class="article-date" id="article-date-serious"></span>
+            </div>
+            <p class="edition-label">Serious Edition</p>
+            <div class="article-body">
+                            <p>Title: First Floodlit Night Match Ends in Narrow 2-1 Defeat for Amman's Amateur Women</p>
+            <br>
+            <p>Introduction:</p>
+            <p>Amman's amateur women's football team stepped onto a lit pitch for the first time last weekend, turning a routine fixture into a community milestone. Over 400 spectators, many of them schoolgirls from nearby neighborhoods, filled the stands to watch the historic evening.</p>
+            <br>
+            <p>Body:</p>
+            <p>The match opened under a canopy of bright floodlights, a first for the club and a visual shift that transformed the modest ground into a stage. From the first whistle, the home side pressed forward, creating several chances before finally breaking the deadlock midway through the second half.</p>
+            <br>
+            <p>The visitors responded swiftly, equalising with a well‑taken strike that sent the crowd into a brief hush. As the clock wound down, tension rose; a late surge saw the home team earn a corner that produced the winning header, only for the opposition to snatch a last‑minute goal that turned the lead into a 2‑1 defeat.</p>
+            <br>
+            <p>Despite the loss, the atmosphere remained upbeat. Young girls perched on the edges of the terraces waved flags and shouted encouragement, their presence a clear sign of growing interest in women's football across the district. The captain later noted how the energy of the crowd lifted the players throughout the game.</p>
+            <br>
+            <p>Closing quote:</p>
+            <p>"We felt the energy of the crowd, and we’ll come back stronger next season," the captain said, promising a swift return to the floodlit arena.</p>
+            </div>
+        </article>
+
+        <article class="article-card">
+            <div class="article-meta">
+                <span class="article-section">Satirical Section</span>
+                <span class="article-date" id="article-date-satirical"></span>
+            </div>
+            <p class="edition-label">Satirical Edition</p>
+            <div class="article-body">
+                            <p>Title: First Night Under Floodlights Produces Predictable Result for Amman's Amateur Women's Team</p>
+            <br>
+            <p>Introduction:</p>
+            <p>Amman's amateur women's football team finally stepped onto a lit pitch last weekend, a milestone that was met with the appropriate level of fanfare. Over 400 spectators, including a contingent of local schoolgirls, gathered to witness history repeat itself in the most ordinary fashion.</p>
+            <br>
+            <p>Body:</p>
+            <p>The stadium’s floodlights, newly installed and humming with the promise of modernity, cast a steady glow over the field, turning the evening into a textbook example of “night football.” The illumination was praised by officials as “adequate,” and the team’s players noted that the light made it easier to see the ball, a fact that will undoubtedly be recorded in the annals of amateur sport.</p>
+            <br>
+            <p>A modest crowd of more than 400 people filled the stands, a number that organizers described as “respectably enthusiastic.” Among them were young girls from nearby schools, whose presence was hailed as a sign of future growth, even as the attendance figures failed to break any records.</p>
+            <br>
+            <p>The match concluded with a 2-1 scoreline, the decisive goal arriving in the final minute—a timing that commentators called “predictably dramatic.” The conceding team’s reaction was measured; they accepted the outcome with the solemnity reserved for any close defeat.</p>
+            <br>
+            <p>In the post‑match interview, the team captain offered a statement that combined gratitude with the customary promise of improvement.</p>
+            <br>
+            <p>Closing quote: “We appreciate the crowd’s energy and will return stronger next season,” the captain said, delivering the line with all the gravitas of a seasoned veteran.</p>
+            </div>
+        </article>
+
+    </div>
+
+    <footer class="site-footer">
+        <p>Agentic 0x0 &mdash; Hello, World! &mdash; Discovery Piscine AI</p>
+    </footer>
+
+    <script>
+        const opts = { weekday: "long", year: "numeric", month: "long", day: "numeric" };
+        const dateStr = new Date().toLocaleDateString("en-GB", opts);
+        document.getElementById("article-date-serious").textContent   = dateStr;
+        document.getElementById("article-date-satirical").textContent = dateStr;
+    </script>
+
+</body>
+</html>
